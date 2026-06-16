@@ -1,0 +1,92 @@
+training/data/
+
+testenv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.env.local
+**/testenv
+
+# Local assistant/editor settings
+.claude/settings.local.json
+
+# Coordinator debug/output (can contain env/tokens or private ticket context)
+coordinator/run_command.txt
+coordinator/error.txt
+
+# Database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / local agent settings
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Flask
+instance/
+.flaskenv
+
+# Test coverage
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Frontend
+node_modules/
+frontend/build/
+
+# Docker
+docker-compose.override.yml
+
+# VS Code
+.launch/
+.settings/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
